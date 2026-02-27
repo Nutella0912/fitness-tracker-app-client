@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ── CSS Variables ── */
+:root {
+  --bg: #0a0a0f;
+  --surface: #13131a;
+  --card: #1a1a24;
+  --border: #2a2a38;
+  --accent: #e8ff3a;
+  --accent2: #3affd4;
+  --text: #f0f0f8;
+  --muted: #7070a0;
+  --danger: #ff4a6e;
+  --success: #3affa0;
+  --bs-body-bg: var(--bg);
+  --bs-body-color: var(--text);
+}
+
+/* ── Base ── */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* ── Bootstrap Form Overrides ── */
+.form-control,
+.form-select {
+  background-color: var(--card) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--card) !important;
+  border-color: var(--accent) !important;
+  color: var(--text) !important;
+  box-shadow: 0 0 0 0.2rem rgba(232, 255, 58, 0.15) !important;
+}
+
+.form-control::placeholder {
+  color: var(--muted) !important;
+}
+
+.form-select option {
+  background: var(--card);
+  color: var(--text);
+}
+
+.form-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ── Custom Buttons ── */
+.btn-fitprimary {
+  background: var(--accent);
+  color: #0a0a0f;
+  font-weight: 600;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-fitprimary:hover:not(:disabled) {
+  background: #d4eb00;
+  transform: translateY(-1px);
+}
+.btn-fitprimary:disabled {
+  opacity: 0.5;
+}
+
+.btn-fitoutline {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+}
+.btn-fitoutline:hover {
+  background: var(--accent);
+  color: #0a0a0f;
+}
+
+.btn-fitdanger {
+  background: transparent;
+  color: var(--danger);
+  border: 1px solid var(--danger);
+  font-size: 0.8rem;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s;
+}
+.btn-fitdanger:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+/* ── Custom Alerts ── */
+.alert-fiterror {
+  background: rgba(255, 74, 110, 0.12);
+  border: 1px solid rgba(255, 74, 110, 0.3);
+  color: var(--danger);
+  border-radius: 8px;
+  font-size: 0.87rem;
+}
+
+.alert-fitsuccess {
+  background: rgba(58, 255, 160, 0.1);
+  border: 1px solid rgba(58, 255, 160, 0.25);
+  color: var(--success);
+  border-radius: 8px;
+  font-size: 0.87rem;
+}
+
+/* ── Bootstrap Modal Overrides ── */
+.modal-content {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 16px !important;
+  color: var(--text) !important;
+}
+.modal-header {
+  border-bottom: 1px solid var(--border) !important;
+}
+.modal-footer {
+  border-top: 1px solid var(--border) !important;
+}
+.modal-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.7rem;
+  letter-spacing: 1px;
+}
+.btn-close {
+  filter: invert(1);
+}
